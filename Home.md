@@ -51,8 +51,6 @@ See [reference guide](https://qiita.com/Yusuke_Pipipi/items/b44cb8442932019c52c9
 
 * Copy the **Database ID** from the URL or use a tool like Notion API Explorer.
 
----
-
 ## Environment Setup
 
 **1. Define Environment Variables (.env file)**
