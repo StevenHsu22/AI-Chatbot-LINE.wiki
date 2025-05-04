@@ -1,13 +1,11 @@
 # Welcome to the AI-Chatbot-LINE Wiki!
 
-## 📚 Table of Contents
+## Table of Contents
 
 1. [LINE Setup](#line-setup)
 2. [Notion Setup](#notion-setup)
 3. [Environment Setup](#environment-setup)
 4. [Usage](#usage)
-
----
 
 ## LINE Setup
 
