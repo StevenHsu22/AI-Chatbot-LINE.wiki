@@ -1,5 +1,3 @@
-# Welcome to the AI-Chatbot-LINE Wiki!
-
 ## Table of Contents
 
 1. [LINE Setup](#line-setup)
